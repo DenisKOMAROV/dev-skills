@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev Flow"
+  short_description: "Plan, implement and independently review a Git task"
+  default_prompt: "Use $dev-flow with subagents to plan, implement and review this task."
